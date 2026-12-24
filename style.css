@@ -1,0 +1,25 @@
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.6 "Segoe UI",Verdana,sans-serif;background:#f4f9ff;color:#22324a}
+h1,h2,h3{color:#1d5fa8}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{border:0;border-bottom:1px solid #b7cde6;padding:9px 10px;text-align:left;font-size:14px;overflow-wrap:anywhere}
+th{color:#1d5fa8;background:#e6f1fd}
+.btn{display:inline-block;background:#ff7f66;color:#2b130e;border:0;border-radius:6px;padding:10px 22px;font:inherit;font-weight:bold;text-decoration:none;cursor:pointer}
+.alt{background:#d9ebff;color:#1d4a80}
+nav{display:flex;justify-content:flex-end;gap:28px;padding:16px 6%;background:#fff;border-bottom:1px solid #b7cde6}
+nav a{color:#22324a;text-decoration:none;padding-bottom:3px}nav a.on{border-bottom:3px solid #ff7f66}
+main{max-width:1000px;margin:24px auto;padding:0 18px}
+.home{text-align:center;background:#fff;border-radius:18px;max-width:640px;padding:0 24px 34px;margin-top:40px;overflow:hidden}
+.home img{display:block;width:calc(100% + 48px);margin:0 -24px;height:340px;object-fit:cover;object-position:top}
+.home h1{font-size:40px;margin:18px 0 0}
+.sheet{display:grid;grid-template-columns:270px minmax(0,1fr);column-gap:28px;align-content:start}
+header{grid-column:1;grid-row:1/span 20;align-self:start;background:#d9ebff;padding:22px;border-radius:16px;overflow-wrap:anywhere}
+header img{width:100%;border-radius:12px}header h1{margin:10px 0 4px}
+h2,.section-body,#printBtn{grid-column:2}
+h2{cursor:pointer;font-size:19px;margin:0 0 6px;border-bottom:3px dotted #ff7f66}
+.section-body{margin-bottom:22px}#printBtn{justify-self:start}
+.sign{text-align:right}
+footer{text-align:center;font-size:13px;padding:14px}
+#topBtn{display:none;position:fixed;right:20px;bottom:20px;padding:10px 14px;border:0;border-radius:6px;background:#1d5fa8;color:#fff}
+@media(max-width:850px){nav{justify-content:center}.sheet{grid-template-columns:minmax(0,1fr)}header,h2,.section-body,#printBtn{grid-column:1;grid-row:auto}header{margin-bottom:18px}header img{max-width:220px}}
+@media print{nav,footer,.btn,#topBtn{display:none!important}body,header{background:#fff}}
